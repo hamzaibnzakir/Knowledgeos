@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { Ban, Copy, KeyRound, RefreshCw, ServerCog, ShieldCheck, Trash2, TriangleAlert, X } from "lucide-react";
 import { api, qs } from "../lib/api";
 import { agentColor } from "./Agents";
+import SecretsSection from "./VpsSecrets";
 import { Cascade, CountUp, rise } from "../components/motion";
 import { bytes, errorText, timeAgo, useDialog, useToast } from "../components/ui";
 
@@ -91,6 +92,8 @@ export default function VpsMcpPage() {
             </div>
           </section>
         </div>
+
+        <SecretsSection />
 
         <div className="tile-head" style={{ margin: "26px 4px 12px" }}><h2>Connected agents</h2><span className="small muted">{active.length} allowed · {blocked.length} blocked</span></div>
         {agents.isLoading ? <div className="empty">Loading…</div> : (

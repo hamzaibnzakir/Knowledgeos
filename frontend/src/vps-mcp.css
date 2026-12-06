@@ -25,3 +25,17 @@
   .vm-top { grid-template-columns: 1fr; }
   .vm-code { font-size: 52px; }
 }
+
+/* ---------- VPS MCP secrets */
+.vm-secrets { margin-top: 14px; }
+.vm-request { display: flex; align-items: center; gap: 12px; padding: 12px 14px; margin: 8px 0; border-radius: 14px;
+  background: color-mix(in srgb, var(--coral) 12%, var(--bg)); overflow: hidden; }
+.vm-request > svg { color: var(--coral); flex: none; animation: vm-ring 2.4s ease-in-out infinite; }
+@keyframes vm-ring { 0%, 70%, 100% { transform: rotate(0); } 76% { transform: rotate(14deg); } 82% { transform: rotate(-12deg); } 88% { transform: rotate(8deg); } }
+.vm-secret-list { display: flex; flex-direction: column; }
+.vm-secret { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.vm-secret:last-child { border-bottom: 0; }
+.vm-secret-name { font-weight: 600; font-size: 13.5px; }
+@media (max-width: 640px) {
+  .vm-request, .vm-secret { flex-wrap: wrap; }
+}
