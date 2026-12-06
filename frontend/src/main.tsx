@@ -9,6 +9,7 @@ import "@fontsource-variable/instrument-sans";
 import "@fontsource/instrument-serif";
 import "@fontsource/instrument-serif/400-italic.css";
 import "./styles.css";
+import "./vps-mcp.css";
 
 const queryClient = new QueryClient({
   defaultOptions: { queries: { staleTime: 15_000, retry: 1, refetchOnWindowFocus: true } },
