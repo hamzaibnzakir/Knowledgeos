@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import {
   Activity, Bot, Brain, CalendarDays, ChevronDown, ChevronRight, FilePlus, FileText, Folder, FolderPlus, Home,
-  Inbox, Network, Search, ServerCog, Settings, Star, X,
+  Inbox, Library, Network, Search, ServerCog, Settings, Star, X,
 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { api, noteHref } from "../lib/api";
@@ -124,6 +124,7 @@ export default function Sidebar({ onPalette, onClose }: { onPalette: () => void;
         <NavItem to="/graph" icon={<Network />}>Graph</NavItem>
         <NavItem to="/agents" icon={<Bot />}>Agents &amp; MCP</NavItem>
         <NavItem to="/vps-mcp" icon={<ServerCog />}>VPS MCP</NavItem>
+        <NavItem to="/skills" icon={<Library />}>Skills</NavItem>
         <NavItem to="/activity" icon={<Activity />}>Activity</NavItem>
         <button onClick={openDaily}><CalendarDays />Today's note</button>
       </nav>

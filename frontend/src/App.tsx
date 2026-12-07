@@ -13,6 +13,7 @@ const SettingsPage = lazy(() => import("./pages/Settings"));
 const ActivityPage = lazy(() => import("./pages/Activity"));
 const AgentsPage = lazy(() => import("./pages/Agents"));
 const VpsMcpPage = lazy(() => import("./pages/VpsMcp"));
+const SkillsPage = lazy(() => import("./pages/Skills"));
 const MemoryPage = lazy(() => import("./pages/Memory"));
 const ReviewPage = lazy(() => import("./pages/Review"));
 const GraphPage = lazy(() => import("./pages/Graph"));
@@ -77,6 +78,7 @@ function Shell() {
           <Route path="/memory" element={<MemoryPage />} />
           <Route path="/agents" element={<AgentsPage />} />
           <Route path="/vps-mcp" element={<VpsMcpPage />} />
+          <Route path="/skills" element={<SkillsPage />} />
           <Route path="/activity" element={<ActivityPage />} />
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
